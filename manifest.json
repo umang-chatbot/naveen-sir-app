@@ -1,0 +1,16 @@
+{
+  "name": "Naveen Sir - Class 10 CBSE",
+  "short_name": "Naveen Sir",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#172554",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
